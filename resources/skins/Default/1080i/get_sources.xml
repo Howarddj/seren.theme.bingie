@@ -261,7 +261,7 @@
                 <width>760</width>
                 <height>6</height>
                 <texture>bingie_white.png</texture>
-                <colordiffuse>33FFFFFF</colordiffuse>
+                <colordiffuse>$INFO[Skin.String(BingieProgressBarBackgroundColor)]</colordiffuse>
             </control>
             <control type="image">
                 <left>0</left>

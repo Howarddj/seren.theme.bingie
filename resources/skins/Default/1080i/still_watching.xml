@@ -23,7 +23,7 @@
         <!-- Up next card -->
         <control type="group">
             <right>70</right>
-            <bottom>150</bottom>
+            <bottom>136</bottom>
             <width>560</width>
             <height>520</height>
             <control type="label">
@@ -31,7 +31,7 @@
                 <height>44</height>
                 <aligny>center</aligny>
                 <font>Bold30</font>
-                <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+                <textcolor>$INFO[Skin.String(BingieOSDLabelTextColor)]</textcolor>
                 <shadowcolor>80000000</shadowcolor>
                 <label>$ADDON[plugin.video.seren 30559]</label>
             </control>
@@ -91,9 +91,9 @@
                     <top>306</top>
                     <width>554</width>
                     <height>6</height>
-                    <texturebg colordiffuse="40FFFFFF">bingie_white.png</texturebg>
+                    <texturebg colordiffuse="$INFO[Skin.String(OSDProgressBarBackgroundColor)]">bingie_white.png</texturebg>
                     <lefttexture></lefttexture>
-                    <midtexture colordiffuse="$INFO[Skin.String(BingieProgressBarColor)]">bingie_white.png</midtexture>
+                    <midtexture colordiffuse="$INFO[Skin.String(OSDProgressBarColor)]">bingie_white.png</midtexture>
                     <righttexture></righttexture>
                 </control>
             </control>
@@ -102,7 +102,7 @@
                 <width>560</width>
                 <height>42</height>
                 <font>Bold32</font>
-                <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+                <textcolor>$INFO[Skin.String(BingieOSDLabelTextColor)]</textcolor>
                 <label>$INFO[Window().Property(item.info.tvshowtitle)]</label>
             </control>
             <control type="label">
@@ -110,85 +110,199 @@
                 <width>560</width>
                 <height>34</height>
                 <font>Reg26</font>
-                <textcolor>$INFO[Skin.String(BingieDeatailsTextColor)]</textcolor>
+                <textcolor>$INFO[Skin.String(BingieOSDSubLabelTextColor)]</textcolor>
                 <label>$INFO[Window().Property(item.info.title)][COLOR $INFO[Skin.String(BingieRatingInDetailsColor)]][B]$INFO[Window().Property(item.info.rating),     ,][/B][/COLOR]</label>
             </control>
         </control>
         <!-- buttons -->
-        <control type="grouplist">
-            <right>70</right>
-            <bottom>60</bottom>
-            <width>1700</width>
-            <height>64</height>
-            <orientation>horizontal</orientation>
-            <align>right</align>
-            <itemgap>14</itemgap>
-                <control type="radiobutton" id="3001">
-                    <width>250</width>
-                    <height>64</height>
-                    <font>Reg28</font>
-                    <align>left</align>
-                    <aligny>center</aligny>
-                    <textoffsetx>72</textoffsetx>
-                    <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
-                    <focusedcolor>$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]</focusedcolor>
-                    <label>$ADDON[plugin.video.seren 30560]</label>
-                    <texturefocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderFocusColor)]">bingie_button.png</texturefocus>
-                    <texturenofocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]">bingie_button.png</texturenofocus>
-                    <textureradioonfocus colordiffuse="$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]">bingie_icon_play.png</textureradioonfocus>
-                    <textureradioofffocus colordiffuse="$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]">bingie_icon_play.png</textureradioofffocus>
-                    <textureradioonnofocus colordiffuse="$INFO[Skin.String(GeneralTextColor)]">bingie_icon_play.png</textureradioonnofocus>
-                    <textureradiooffnofocus colordiffuse="$INFO[Skin.String(GeneralTextColor)]">bingie_icon_play.png</textureradiooffnofocus>
-                    <radioposx>28</radioposx>
-                    <radioposy>20</radioposy>
-                    <radiowidth>24</radiowidth>
-                    <radioheight>24</radioheight>
-                    <pulseonselect>false</pulseonselect>
-                </control>
-                <control type="radiobutton" id="3003">
-                    <width>170</width>
-                    <height>64</height>
-                    <font>Reg28</font>
-                    <align>left</align>
-                    <aligny>center</aligny>
-                    <textoffsetx>72</textoffsetx>
-                    <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
-                    <focusedcolor>$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]</focusedcolor>
-                    <label>$ADDON[plugin.video.seren 30561]</label>
-                    <texturefocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderFocusColor)]">bingie_button.png</texturefocus>
-                    <texturenofocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]">bingie_button.png</texturenofocus>
-                    <textureradioonfocus colordiffuse="$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]">bingie_icon_stop.png</textureradioonfocus>
-                    <textureradioofffocus colordiffuse="$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]">bingie_icon_stop.png</textureradioofffocus>
-                    <textureradioonnofocus colordiffuse="$INFO[Skin.String(GeneralTextColor)]">bingie_icon_stop.png</textureradioonnofocus>
-                    <textureradiooffnofocus colordiffuse="$INFO[Skin.String(GeneralTextColor)]">bingie_icon_stop.png</textureradiooffnofocus>
-                    <radioposx>28</radioposx>
-                    <radioposy>20</radioposy>
-                    <radiowidth>24</radiowidth>
-                    <radioheight>24</radioheight>
-                    <pulseonselect>false</pulseonselect>
-                </control>
-                <control type="radiobutton" id="3002">
-                    <width>180</width>
-                    <height>64</height>
-                    <font>Reg28</font>
-                    <align>left</align>
-                    <aligny>center</aligny>
-                    <textoffsetx>72</textoffsetx>
-                    <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
-                    <focusedcolor>$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]</focusedcolor>
-                    <label>$ADDON[plugin.video.seren 30459]</label>
-                    <texturefocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderFocusColor)]">bingie_button.png</texturefocus>
-                    <texturenofocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]">bingie_button.png</texturenofocus>
-                    <textureradioonfocus colordiffuse="$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]">bingie_icon_close.png</textureradioonfocus>
-                    <textureradioofffocus colordiffuse="$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]">bingie_icon_close.png</textureradioofffocus>
-                    <textureradioonnofocus colordiffuse="$INFO[Skin.String(GeneralTextColor)]">bingie_icon_close.png</textureradioonnofocus>
-                    <textureradiooffnofocus colordiffuse="$INFO[Skin.String(GeneralTextColor)]">bingie_icon_close.png</textureradiooffnofocus>
-                    <radioposx>28</radioposx>
-                    <radioposy>20</radioposy>
-                    <radiowidth>24</radiowidth>
-                    <radioheight>24</radioheight>
-                    <pulseonselect>false</pulseonselect>
-                </control>
+        <!-- 3001 -->
+        <control type="group">
+            <left>1529</left>
+            <top>968</top>
+            <width>193</width>
+            <height>52</height>
+            <animation effect="slide" end="58,0" time="240" tween="cubic" easing="out" condition="Control.HasFocus(3003)">Conditional</animation>
+            <animation effect="slide" end="47,0" time="240" tween="cubic" easing="out" condition="Control.HasFocus(3002)">Conditional</animation>
+            <control type="image">
+                <width>52</width>
+                <height>52</height>
+                <texture border="10">bingie/border/default_button_focus.png</texture>
+                <colordiffuse>$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]</colordiffuse>
+                <visible>!Control.HasFocus(3001)</visible>
+            </control>
+            <control type="image">
+                <width>193</width>
+                <height>52</height>
+                <texture border="10">bingie/border/default_button_focus.png</texture>
+                <colordiffuse>$INFO[Skin.String(ViewDetailsBorderFocusColor)]</colordiffuse>
+                <visible>Control.HasFocus(3001)</visible>
+                <animation effect="fade" start="0" end="100" time="180">Visible</animation>
+            </control>
+            <control type="image">
+                <left>14</left>
+                <top>14</top>
+                <width>24</width>
+                <height>24</height>
+                <texture>bingie_btn_play.png</texture>
+                <colordiffuse>$INFO[Skin.String(BingieButtonTextColor)]</colordiffuse>
+                <visible>!Control.HasFocus(3001)</visible>
+            </control>
+            <control type="image">
+                <left>14</left>
+                <top>14</top>
+                <width>24</width>
+                <height>24</height>
+                <texture>bingie_btn_play.png</texture>
+                <colordiffuse>$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]</colordiffuse>
+                <visible>Control.HasFocus(3001)</visible>
+            </control>
+            <control type="label">
+                <left>50</left>
+                <width>127</width>
+                <height>52</height>
+                <aligny>center</aligny>
+                <font>Reg24</font>
+                <textcolor>$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]</textcolor>
+                <scroll>false</scroll>
+                <label>$ADDON[plugin.video.seren 30560]</label>
+                <visible>Control.HasFocus(3001)</visible>
+                <animation effect="fade" start="0" end="100" time="220" delay="120">Visible</animation>
+            </control>
+            <control type="button" id="3001">
+                <width>52</width>
+                <height>52</height>
+                <texturefocus></texturefocus>
+                <texturenofocus></texturenofocus>
+                <label></label>
+                <pulseonselect>false</pulseonselect>
+                <onright>3003</onright>
+            </control>
+        </control>
+        <!-- 3003 -->
+        <control type="group">
+            <left>1734</left>
+            <top>968</top>
+            <width>135</width>
+            <height>52</height>
+            <animation effect="slide" end="-83,0" time="240" tween="cubic" easing="out" condition="Control.HasFocus(3003)">Conditional</animation>
+            <animation effect="slide" end="-94,0" time="240" tween="cubic" easing="out" condition="Control.HasFocus(3002)">Conditional</animation>
+            <control type="image">
+                <width>52</width>
+                <height>52</height>
+                <texture border="10">bingie/border/default_button_focus.png</texture>
+                <colordiffuse>$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]</colordiffuse>
+                <visible>!Control.HasFocus(3003)</visible>
+            </control>
+            <control type="image">
+                <width>135</width>
+                <height>52</height>
+                <texture border="10">bingie/border/default_button_focus.png</texture>
+                <colordiffuse>$INFO[Skin.String(ViewDetailsBorderFocusColor)]</colordiffuse>
+                <visible>Control.HasFocus(3003)</visible>
+                <animation effect="fade" start="0" end="100" time="180">Visible</animation>
+            </control>
+            <control type="image">
+                <left>14</left>
+                <top>14</top>
+                <width>24</width>
+                <height>24</height>
+                <texture>bingie_btn_stop.png</texture>
+                <colordiffuse>$INFO[Skin.String(BingieButtonTextColor)]</colordiffuse>
+                <visible>!Control.HasFocus(3003)</visible>
+            </control>
+            <control type="image">
+                <left>14</left>
+                <top>14</top>
+                <width>24</width>
+                <height>24</height>
+                <texture>bingie_btn_stop.png</texture>
+                <colordiffuse>$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]</colordiffuse>
+                <visible>Control.HasFocus(3003)</visible>
+            </control>
+            <control type="label">
+                <left>50</left>
+                <width>69</width>
+                <height>52</height>
+                <aligny>center</aligny>
+                <font>Reg24</font>
+                <textcolor>$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]</textcolor>
+                <scroll>false</scroll>
+                <label>$ADDON[plugin.video.seren 30561]</label>
+                <visible>Control.HasFocus(3003)</visible>
+                <animation effect="fade" start="0" end="100" time="220" delay="120">Visible</animation>
+            </control>
+            <control type="button" id="3003">
+                <width>52</width>
+                <height>52</height>
+                <texturefocus></texturefocus>
+                <texturenofocus></texturenofocus>
+                <label></label>
+                <pulseonselect>false</pulseonselect>
+                <onleft>3001</onleft>
+                <onright>3002</onright>
+            </control>
+        </control>
+        <!-- 3002 -->
+        <control type="group">
+            <left>1798</left>
+            <top>968</top>
+            <width>146</width>
+            <height>52</height>
+            <animation effect="slide" end="-94,0" time="240" tween="cubic" easing="out" condition="Control.HasFocus(3002)">Conditional</animation>
+            <control type="image">
+                <width>52</width>
+                <height>52</height>
+                <texture border="10">bingie/border/default_button_focus.png</texture>
+                <colordiffuse>$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]</colordiffuse>
+                <visible>!Control.HasFocus(3002)</visible>
+            </control>
+            <control type="image">
+                <width>146</width>
+                <height>52</height>
+                <texture border="10">bingie/border/default_button_focus.png</texture>
+                <colordiffuse>$INFO[Skin.String(ViewDetailsBorderFocusColor)]</colordiffuse>
+                <visible>Control.HasFocus(3002)</visible>
+                <animation effect="fade" start="0" end="100" time="180">Visible</animation>
+            </control>
+            <control type="image">
+                <left>14</left>
+                <top>14</top>
+                <width>24</width>
+                <height>24</height>
+                <texture>bingie_btn_close.png</texture>
+                <colordiffuse>$INFO[Skin.String(BingieButtonTextColor)]</colordiffuse>
+                <visible>!Control.HasFocus(3002)</visible>
+            </control>
+            <control type="image">
+                <left>14</left>
+                <top>14</top>
+                <width>24</width>
+                <height>24</height>
+                <texture>bingie_btn_close.png</texture>
+                <colordiffuse>$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]</colordiffuse>
+                <visible>Control.HasFocus(3002)</visible>
+            </control>
+            <control type="label">
+                <left>50</left>
+                <width>80</width>
+                <height>52</height>
+                <aligny>center</aligny>
+                <font>Reg24</font>
+                <textcolor>$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]</textcolor>
+                <scroll>false</scroll>
+                <label>$ADDON[plugin.video.seren 30459]</label>
+                <visible>Control.HasFocus(3002)</visible>
+                <animation effect="fade" start="0" end="100" time="220" delay="120">Visible</animation>
+            </control>
+            <control type="button" id="3002">
+                <width>52</width>
+                <height>52</height>
+                <texturefocus></texturefocus>
+                <texturenofocus></texturenofocus>
+                <label></label>
+                <pulseonselect>false</pulseonselect>
+                <onleft>3003</onleft>
+            </control>
         </control>
     </controls>
 </window>

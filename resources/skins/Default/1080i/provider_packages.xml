@@ -289,7 +289,8 @@
                         <aligny>center</aligny>
                         <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
                         <focusedcolor>$INFO[Skin.String(ButtonFocusTextColor)]</focusedcolor>
-                        <texturefocus border="12" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">bingie_panel.png</texturefocus>
+                        <disabledcolor>$INFO[Skin.String(ButtonDisableTextColor)]</disabledcolor>
+                        <texturefocus border="10" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">diffuse/panel.png</texturefocus>
                         <texturenofocus></texturenofocus>
                         <pulseonselect>false</pulseonselect>
                         <label>$ADDON[plugin.video.seren 30238]</label>
@@ -302,7 +303,8 @@
                         <aligny>center</aligny>
                         <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
                         <focusedcolor>$INFO[Skin.String(ButtonFocusTextColor)]</focusedcolor>
-                        <texturefocus border="12" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">bingie_panel.png</texturefocus>
+                        <disabledcolor>$INFO[Skin.String(ButtonDisableTextColor)]</disabledcolor>
+                        <texturefocus border="10" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">diffuse/panel.png</texturefocus>
                         <texturenofocus></texturenofocus>
                         <pulseonselect>false</pulseonselect>
                         <label>$ADDON[plugin.video.seren 30459]</label>

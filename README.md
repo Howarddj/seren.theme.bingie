@@ -13,6 +13,14 @@ Install: Seren > Tools > Theme Manager > Install Theme, then either browse to a 
 Updates come from this repo: Seren compares the installed version with `resources/skins/meta.json` on `main`,
 so bump `version` there when you push a change.
 
+## Buttons
+
+Buttons use Bingie's own button textures and its button colour settings (Skin Settings > Colours:
+button, focused button and button text colours), so they change when you change Bingie.
+The playback pop-ups (Playing Next, Still Watching, Skip Outro, Skip Intro) show compact icon
+buttons; the focused button widens and fades in its label. Progress bars use Bingie's progress bar
+colours (OSD progress colours on the pop-ups).
+
 ## Media flags
 
 Source Select, Manual Caching and the Resolver show resolution, HDR, video codec, audio codec,

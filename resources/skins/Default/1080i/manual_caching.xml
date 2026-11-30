@@ -369,11 +369,11 @@
                 <font>Reg26</font>
                 <align>center</align>
                 <aligny>center</aligny>
-                <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+                <textcolor>$INFO[Skin.String(BingieButtonTextColor)]</textcolor>
                 <focusedcolor>$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]</focusedcolor>
                 <pulseonselect>false</pulseonselect>
-                <texturefocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderFocusColor)]">bingie_button.png</texturefocus>
-                <texturenofocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]">bingie_button.png</texturenofocus>
+                <texturefocus border="10" colordiffuse="$INFO[Skin.String(ViewDetailsBorderFocusColor)]">bingie/border/default_button_focus.png</texturefocus>
+                <texturenofocus border="10" colordiffuse="$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]">bingie/border/default_button_focus.png</texturenofocus>
                 <label>$INFO[Window().Property(close.text)]</label>
             </control>
             </control>
