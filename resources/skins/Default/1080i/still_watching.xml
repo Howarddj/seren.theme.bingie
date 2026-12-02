@@ -15,82 +15,82 @@
     </animation>
     <controls>
         <control type="image">
-            <top>380</top>
+            <top>580</top>
             <width>1920</width>
-            <height>700</height>
+            <height>500</height>
             <texture>bingie_gradient_bottom.png</texture>
         </control>
-        <!-- Up next card -->
+        <!-- Up next card: same width as the button row -->
         <control type="group">
             <right>70</right>
-            <bottom>136</bottom>
-            <width>560</width>
-            <height>520</height>
+            <bottom>132</bottom>
+            <width>340</width>
+            <height>303</height>
             <control type="label">
-                <width>560</width>
-                <height>44</height>
+                <width>340</width>
+                <height>36</height>
                 <aligny>center</aligny>
-                <font>Bold30</font>
+                <font>Bold24</font>
                 <textcolor>$INFO[Skin.String(BingieOSDLabelTextColor)]</textcolor>
                 <shadowcolor>80000000</shadowcolor>
                 <label>$ADDON[plugin.video.seren 30559]</label>
             </control>
             <control type="group">
-                <top>54</top>
+                <top>42</top>
                 <control type="image">
-                    <width>560</width>
-                    <height>315</height>
-                    <texture border="12">bingie_panel.png</texture>
+                    <width>340</width>
+                    <height>191</height>
+                    <texture border="10">bingie/border/default_button_focus.png</texture>
                     <colordiffuse>$INFO[Skin.String(ButtonColor)]</colordiffuse>
                 </control>
                 <control type="image">
-                    <left>3</left>
-                    <top>3</top>
-                    <width>554</width>
-                    <height>309</height>
+                    <left>2</left>
+                    <top>2</top>
+                    <width>336</width>
+                    <height>187</height>
                     <aspectratio>scale</aspectratio>
                     <texture background="true">$INFO[Window().Property(item.art.fanart)]</texture>
                     <visible>String.IsEmpty(Window().Property(item.art.landscape)) + String.IsEmpty(Window().Property(item.art.thumb))</visible>
                 </control>
                 <control type="image">
-                    <left>3</left>
-                    <top>3</top>
-                    <width>554</width>
-                    <height>309</height>
+                    <left>2</left>
+                    <top>2</top>
+                    <width>336</width>
+                    <height>187</height>
                     <aspectratio>scale</aspectratio>
                     <texture background="true">$INFO[Window().Property(item.art.thumb)]</texture>
                     <visible>String.IsEmpty(Window().Property(item.art.landscape)) + !String.IsEmpty(Window().Property(item.art.thumb))</visible>
                 </control>
                 <control type="image">
-                    <left>3</left>
-                    <top>3</top>
-                    <width>554</width>
-                    <height>309</height>
+                    <left>2</left>
+                    <top>2</top>
+                    <width>336</width>
+                    <height>187</height>
                     <aspectratio>scale</aspectratio>
                     <texture background="true">$INFO[Window().Property(item.art.landscape)]</texture>
                     <visible>!String.IsEmpty(Window().Property(item.art.landscape))</visible>
                 </control>
                 <control type="image">
-                    <left>3</left>
-                    <top>172</top>
-                    <width>554</width>
-                    <height>140</height>
+                    <left>2</left>
+                    <top>99</top>
+                    <width>336</width>
+                    <height>90</height>
                     <texture>bingie_gradient_bottom.png</texture>
                 </control>
                 <control type="label">
-                    <left>22</left>
-                    <top>261</top>
-                    <width>516</width>
-                    <height>36</height>
-                    <font>Bold26</font>
+                    <left>16</left>
+                    <top>147</top>
+                    <width>308</width>
+                    <height>30</height>
+                    <font>Bold22</font>
                     <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
                     <label>$INFO[Window().Property(item.info.season),S,:]$INFO[Window().Property(item.info.episode),E,]</label>
                 </control>
                 <control type="progress" id="3014">
-                    <left>3</left>
-                    <top>306</top>
-                    <width>554</width>
-                    <height>6</height>
+                    <left>2</left>
+                    <top>184</top>
+                    <width>336</width>
+                    <height>5</height>
                     <texturebg colordiffuse="$INFO[Skin.String(OSDProgressBarBackgroundColor)]">bingie_white.png</texturebg>
                     <lefttexture></lefttexture>
                     <midtexture colordiffuse="$INFO[Skin.String(OSDProgressBarColor)]">bingie_white.png</midtexture>
@@ -98,18 +98,20 @@
                 </control>
             </control>
             <control type="label">
-                <top>383</top>
-                <width>560</width>
-                <height>42</height>
-                <font>Bold32</font>
+                <top>241</top>
+                <width>340</width>
+                <height>34</height>
+                <aligny>center</aligny>
+                <font>Bold26</font>
                 <textcolor>$INFO[Skin.String(BingieOSDLabelTextColor)]</textcolor>
                 <label>$INFO[Window().Property(item.info.tvshowtitle)]</label>
             </control>
             <control type="label">
-                <top>425</top>
-                <width>560</width>
-                <height>34</height>
-                <font>Reg26</font>
+                <top>275</top>
+                <width>340</width>
+                <height>28</height>
+                <aligny>center</aligny>
+                <font>Reg22</font>
                 <textcolor>$INFO[Skin.String(BingieOSDSubLabelTextColor)]</textcolor>
                 <label>$INFO[Window().Property(item.info.title)][COLOR $INFO[Skin.String(BingieRatingInDetailsColor)]][B]$INFO[Window().Property(item.info.rating),     ,][/B][/COLOR]</label>
             </control>
